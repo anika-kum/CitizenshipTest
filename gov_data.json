@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:01:13+00:00",
+  "updated": "2026-12-02T00:53:03+00:00",
   "sources": {
     "senators": "https://www.senate.gov/senators/index.htm",
     "representatives": "https://www.house.gov/representatives",
@@ -16,10 +16,6 @@
     "Maryland": [
       "Angela D. Alsobrooks",
       "Chris Van Hollen"
-    ],
-    "Oklahoma": [
-      "Alan Armstrong",
-      "James Lankford"
     ],
     "Wisconsin": [
       "Tammy Baldwin",
@@ -144,6 +140,10 @@
     "New Mexico": [
       "Martin Heinrich",
       "Ben Ray Luj&aacute;n"
+    ],
+    "Oklahoma": [
+      "Kevin Hern",
+      "James Lankford"
     ],
     "Hawaii": [
       "Mazie K. Hirono",
@@ -1546,7 +1546,7 @@
     "Oklahoma": [
       {
         "district": "1st",
-        "name": "Kevin Hern"
+        "name": "Mark Tedford"
       },
       {
         "district": "2nd",
