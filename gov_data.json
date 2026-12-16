@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T00:09:33+00:00",
+  "updated": "2026-12-16T01:48:46+00:00",
   "sources": {
     "senators": "https://www.senate.gov/senators/index.htm",
     "representatives": "https://www.house.gov/representatives",
@@ -56,6 +56,10 @@
     "Alabama": [
       "Katie Boyd Britt",
       "Tommy Tuberville"
+    ],
+    "Ohio": [
+      "Sherrod Brown",
+      "Bernie Moreno"
     ],
     "North Carolina": [
       "Ted Budd",
@@ -148,10 +152,6 @@
     "Hawaii": [
       "Mazie K. Hirono",
       "Brian Schatz"
-    ],
-    "Ohio": [
-      "Jon Husted",
-      "Bernie Moreno"
     ],
     "Mississippi": [
       "Cindy Hyde-Smith",
